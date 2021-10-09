@@ -2,10 +2,4 @@
 
 **Lab3**
 * [1.***]()
-Text text Text textText text
-Text textText text
 * [1.***]()
-Text textText text
-Text textText text
-Text text
-Text text
